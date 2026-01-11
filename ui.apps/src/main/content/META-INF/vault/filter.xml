@@ -1,0 +1,5 @@
+<workspaceFilter version="1.0">
+    <filter root="/apps/honeywell/clientlibs"/>
+    <filter root="/apps/honeywell/components"/>
+    <filter root="/apps/honeywell/i18n"/>
+</workspaceFilter>

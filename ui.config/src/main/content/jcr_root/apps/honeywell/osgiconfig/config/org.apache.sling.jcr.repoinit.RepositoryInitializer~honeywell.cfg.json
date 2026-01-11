@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/honeywell",
+        "create path (nt:unstructured) /content/dam/honeywell/jcr:content",
+        "set properties on /content/dam/honeywell/jcr:content\n  set cq:conf{String} to /conf/honeywell\n  set jcr:title{String} to \"Honey Well\"\nend"
+    ]
+}

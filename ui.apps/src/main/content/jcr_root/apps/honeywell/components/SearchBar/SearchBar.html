@@ -1,0 +1,9 @@
+<div calss="searchBar" data-sly-use.model="com.honeywell.core.models. Getdropdownoptions">
+<input type="text" id="searchinput" placeholder="search ">
+<ul class="search-inputDropdown">
+<lis data-sly-repeat.path=${model.DropdownPath}>
+${path}
+</lis>
+</ul>
+<button id="searchid">Search</button>
+</div>

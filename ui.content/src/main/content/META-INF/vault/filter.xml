@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/honeywell" mode="merge"/>
+    <filter root="/content/honeywell" mode="merge"/>
+    <filter root="/content/dam/honeywell" mode="merge">
+        <exclude pattern="/content/dam/honeywell(/.*)?"/>
+        <include pattern="/content/dam/honeywell/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/honeywell/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/honeywell" mode="merge"/>
+</workspaceFilter>

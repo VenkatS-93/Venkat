@@ -1,0 +1,9 @@
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html" />
+<sly data-sly-call="${clientlib.js @ categories='borewelldetails'}" />
+
+<div class="button-load-details"
+     data-servlet-url="/bin/myimogo/details">
+    
+    <button class="load-button">ButtonLoad</button>
+    <div class="result" style="display:none;"></div>
+</div>
